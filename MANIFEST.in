@@ -1,0 +1,5 @@
+include LICENSE README.md
+recursive-include native *
+recursive-include comfyui_nodes *.py
+recursive-include benchmarks *.py
+global-exclude *.pyc __pycache__

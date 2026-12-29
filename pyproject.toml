@@ -1,0 +1,23 @@
+[project]
+name = "gguf-gemm"
+version = "0.1.0"
+description = "Zero-alloc fused GGUF K-Quant (Q4_K_M/Q5_K_M/Q6_K/Q8_0) to W4A8 and FP16-Acc large-M DiT GEMM engine for consumer GPUs (sm_86/sm_89/sm_120)"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Ixapta" }]
+dependencies = [
+    "numpy>=2.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Ixapta/gguf-gemm"
+Repository = "https://github.com/Ixapta/gguf-gemm"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
